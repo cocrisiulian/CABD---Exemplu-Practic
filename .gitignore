@@ -1,0 +1,34 @@
+# Mediu virtual Python
+venv/
+env/
+ENV/
+
+# Fișiere de configurație sensibile
+.env
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Modele descărcate
+sentence_transformers_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Rezultate test
+results/
+*.csv
+*.xlsx
